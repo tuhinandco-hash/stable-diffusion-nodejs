@@ -28,7 +28,7 @@
   "dependencies": {
     "@huggingface/hub": "^0.5.1",
     "@tensorflow/tfjs": "^4.4.0",
-    "onnxruntime-node-gpu": "^1.14.0",
+    "onnxruntime-web": "^1.23.0",
     "pngjs": "^7.0.0",
     "tqdm": "^2.0.3"
   }
